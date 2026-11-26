@@ -94,8 +94,8 @@ src_install() {
 	insinto ${DIR}
 	doins -r *
 
-	fperms 755 "${DIR}"/bin/{format.sh,fsnotifier,inspect.sh,jetbrains_client.sh,ltedit.sh,rider,rider.sh,restarter}
-	fperms 755 "${DIR}"/lib/ReSharperHost/linux-x64/{JetBrains.Debugger.Worker,JetBrains.ProcessEnumerator.Worker,Rider.Backend}
+	fperms 755 "${DIR}"/bin/{format.sh,fsnotifier,inspect.sh,jetbrains_client.sh,ltedit.sh,rider,rider.sh,restarter,remote-dev-server,remote-dev-server.sh}
+	fperms 755 "${DIR}"/lib/ReSharperHost/linux-x64/{JetBrains.Debugger.Worker,JetBrains.ProcessEnumerator.Worker,Rider.Backend,Rider.BackendHost}
 	fperms 755 "${DIR}/${JRE_DIR}"/bin/{java,javac,javadoc,jcmd,jdb,jfr,jhsdb,jinfo,jmap,jps,jrunscript,jstack,jstat,keytool,rmiregistry,serialver}
 	fperms 755 "${DIR}"/${JRE_DIR}/lib/{jexec,jspawnhelper}
 
